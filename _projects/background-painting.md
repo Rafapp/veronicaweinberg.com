@@ -37,18 +37,33 @@ sections:
     description: >-
       A visual development project surrounding a fierce cooking competition set
       in a big city, where contestants battle each other while they cook!
-    made_with: Procreate
+    made_with: Photoshop
     rows:
       - images:
           - /images/battle-kitchen/08.jpg
-        square_thumbs: false
-      - images:
           - /images/battle-kitchen/09.jpg
-        square_thumbs: false
-      - images:
-          - /images/battle-kitchen/12.png
-        square_thumbs: false
-      - images:
           - /images/battle-kitchen/10.jpg
-        square_thumbs: false
+          - /images/battle-kitchen/12.png
+          - /images/battle-kitchen/13.jpg
+        layout: slideshow
+        square_thumbs: true
+  - heading: Leftover Detective
+    description: >-
+      A short film currently in production featuring Eloise, a 24-year-old data
+      entry clerk who lives in a small apartment with one too many roommates.
+      After a long day of crunching numbers, she discovers that her
+      much-anticipated leftovers have disappeared! Furious, she takes up the
+      case and investigates her roommates in order to avenge her Lo Mein.
+    made_with: ToonBoom Harmony
+    rows:
+      - images:
+          - /images/leftover-detective/03.png
+          - /images/leftover-detective/04.png
+          - /images/leftover-detective/05.png
+          - /images/leftover-detective/06.png
+          - /images/leftover-detective/07.png
+          - /images/leftover-detective/08.png
+          - /images/leftover-detective/09.png
+        layout: slideshow
+        square_thumbs: true
 ---
