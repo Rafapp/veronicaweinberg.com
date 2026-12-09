@@ -46,6 +46,7 @@ sections:
           - /images/battle-kitchen/12.png
           - /images/battle-kitchen/13.jpg
         layout: slideshow
+        height: 557
         square_thumbs: true
   - heading: Leftover Detective
     description: >-
@@ -65,5 +66,6 @@ sections:
           - /images/leftover-detective/08.png
           - /images/leftover-detective/09.png
         layout: slideshow
+        height: 557
         square_thumbs: true
 ---
